@@ -8,9 +8,11 @@ import (
 )
 
 type Config struct {
-	ServerPort       string
-	DirectusApiUrl   string
-	DirectusApiToken string
+	ServerPort         string
+	DirectusApiUrl     string
+	DirectusApiToken   string
+	JWTSecretKey       string
+	JWTExpirationHours int
 }
 
 func Load() *Config {
